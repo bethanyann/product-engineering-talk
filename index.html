@@ -75,6 +75,12 @@
     color: #444;
     margin: 0 0 10px;
   }
+  .group h2.match-h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 16px;
+  }
   .no-link {
     display: block;
     padding: 14px 18px;
@@ -89,6 +95,22 @@
     display: block;
     margin-top: 2px;
   }
+  .profile-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+  }
+  .profile-card .avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .profile-card .profile-text {
+    display: block;
+  }
   @media (prefers-color-scheme: dark) {
     body { background: #121212; color: #eaeaea; }
     p.subtitle { color: #999; }
@@ -97,6 +119,7 @@
     a .url { color: #999; }
     footer { color: #555; }
     .group h2 { color: #bbb; }
+    .group h2.match-h1 { color: #eaeaea; }
     .no-link { border-color: #444; color: #eaeaea; }
     .no-link .url { color: #999; }
   }
@@ -197,7 +220,18 @@
   </ul>
 </div>
 
-<footer>Last updated August 24, 2026</footer>
+<div class="group">
+  <h2 class="match-h1">Connect with me</h2>
+  <a href="https://www.linkedin.com/in/bethanyann/" class="profile-card">
+    <img class="avatar" src="headshot_thumb.jpg" alt="Bethany Ann">
+    <span class="profile-text">
+      <span class="label">Bethany Ann</span>
+      <span class="url">Software Engineer · LinkedIn</span>
+    </span>
+  </a>
+</div>
+
+<footer>Last updated August 30, 2026</footer>
 
 </body>
 </html>
